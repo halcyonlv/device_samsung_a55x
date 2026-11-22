@@ -12,8 +12,8 @@ PRODUCT_NAME := halcyon_a55x
 PRODUCT_MODEL := SM-A556B
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="a55xnaxx-user 14 UP1A.231005.007 A556BXXSIDZI3 release-keys" \
-    BuildFingerprint=samsung/a55xnaxx/a55x:14/UP1A.231005.007/A556BXXSIDZI3:user/release-keys \
+    BuildDesc="a55xnaxx-user 14 UP1A.231005.007 A556BXXUIEZJ1 release-keys" \
+    BuildFingerprint=samsung/a55xnaxx/a55x:14/UP1A.231005.007/A556BXXUIEZJ1:user/release-keys \
     DeviceProduct=a55xnaxx \
     SystemName=a55xnaxx
 
